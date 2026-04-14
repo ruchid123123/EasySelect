@@ -2,7 +2,7 @@
   "manifest_version": 3,
   "name": "Easy Select",
   "description": "Get readable & maintainable css selector from elements",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "devtools_page": "devtools-panel-loader.html",
   "background": {
     "service_worker": "js/background.js"

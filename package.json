@@ -1,6 +1,6 @@
 {
   "name": "easy-select",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "private": true,
   "author": "fy <fy0748@gmail.com>",
   "packageManager": "pnpm@9.0.0",

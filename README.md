@@ -1,3 +1,5 @@
+# Forked from [fy0/EasySelect](https://github.com/fy0/EasySelect)
+
 # EasySelect
 
 ![](misc/example.png)

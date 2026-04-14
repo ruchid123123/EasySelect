@@ -86,6 +86,3 @@ npm run analyze # 分析包组件大小
 * 基于元素的选项记忆
 
 
-### 响应号召，出摊摆碗
-
-![](misc/sponsor.png)

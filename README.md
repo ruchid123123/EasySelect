@@ -50,6 +50,3 @@ npm run build
 npm run analyze
 ```
 
-### Sponsor
-
-![](misc/sponsor.png)
